@@ -1,0 +1,61 @@
+/* Bottom fixed navbar — shared across pages */
+.bottom-navbar {
+    position: fixed;      /* key change: fixed so it stays always in same place */
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(20, 20, 20, 0.92);
+    padding: 12px 32px;
+    border-radius: 40px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6);
+    z-index: 2000;
+    backdrop-filter: blur(6px);
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+  }
+  
+  .nav-link {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 15px;   /* changed to smaller so it looks tidy in a floating bar */
+    letter-spacing: 0.6px;
+    padding: 6px 8px;
+    transition: color 0.18s ease, transform 0.12s ease;
+    display: inline-block;
+  }
+  
+  .nav-link:hover {
+    color: #00aaff;
+    transform: translateY(-2px);
+  }
+  
+  .nav-link.active {
+    color: #00aaff;
+    font-weight: 600;
+  }
+
+
+
+  /* Large desktops */
+@media (min-width: 1440px) {}
+
+/* Laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets */
+@media (max-width: 992px) {}
+
+/* Large phones */
+@media (max-width: 768px) {}
+
+/* Small phones */
+@media (max-width: 480px) {}
+
+  

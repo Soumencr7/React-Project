@@ -1,0 +1,114 @@
+/* Main slider container fills available space */
+.slider-main {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    left: 0;
+    top: 0;
+    overflow: hidden;
+    z-index: 1;
+    
+  }
+  
+  /* Individual slide content */
+  .slide-content {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    transition: opacity 0.6s;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+  }
+  
+  .slide-content.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  
+  /* The slide image (shows for stage 2 & 3) */
+  .slider-img {
+    max-height: 80vh;    /* Image will be no taller than 60% of viewport height */
+    max-width: 95vw;     /* Image width fits the design, adjust as needed */
+    width: auto;
+    height: auto;
+    object-fit: contain; /* Show the whole image inside its box */
+    margin: 0 auto;
+    display: block;
+    filter: brightness(0.55);
+    position: relative;
+    z-index: 2;
+    
+  }
+  
+  
+  
+  /* The big watermark/centered title */
+  .slide-title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    font-size: 7vw;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 9px;
+    color: #2e2e2e; /* faded for stage 1 */
+    opacity: 0.93;
+    z-index: 4;
+    pointer-events: none;
+    text-align: center;
+  }
+  
+  .slide-content.active .slider-img + .slide-title {
+    color: transparent;
+    -webkit-text-stroke: 2.5px #fff; /* outlined for watermark stage */
+    opacity: 0.88;
+  }
+  
+  /* Slide indicators ("dots") */
+  .slide-indicators {
+    position: absolute;
+    right: 40px;
+    bottom: 55px;
+    z-index: 20;
+    display: flex;
+    gap: 10px;
+  }
+  .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+    opacity: 0.55;
+    transition: background 0.3s;
+  }
+  .dot.active {
+    background: #16bcff;
+    opacity: 1;
+  }
+
+
+
+
+  /* Large desktops */
+@media (min-width: 1440px) {}
+
+/* Laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets */
+@media (max-width: 992px) {}
+
+/* Large phones */
+@media (max-width: 768px) {}
+
+/* Small phones */
+@media (max-width: 480px) {}
+
+  

@@ -1,38 +1,44 @@
-.App {
-  text-align: center;
+/* src/App.css */
+
+
+
+body {
+  margin: 0;
+  background-color: #0d0d0d; /* dark background */
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* General H2 override that might affect other pages, 
+   but it was causing issues for your hero-line, so I'll keep 
+   the general parts here and the specific parts in Home.css */
+h2 {
+  font-style: italic;
+  font-weight: 500;
+  color: #999;
+  font-size: 1.2rem;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+  max-width: 1250px;
+  margin: 30px auto;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
+/* Any other true global styles (e.g., utility classes not shown here) would remain in App.css. */
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
 
-.App-link {
-  color: #61dafb;
-}
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+/* Large desktops */
+@media (min-width: 1440px) {}
+
+/* Laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets */
+@media (max-width: 992px) {}
+
+/* Large phones */
+@media (max-width: 768px) {}
+
+/* Small phones */
+@media (max-width: 480px) {}

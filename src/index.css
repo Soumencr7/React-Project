@@ -11,3 +11,20 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+
+/* Large desktops */
+@media (min-width: 1440px) {}
+
+/* Laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets */
+@media (max-width: 992px) {}
+
+/* Large phones */
+@media (max-width: 768px) {}
+
+/* Small phones */
+@media (max-width: 480px) {}

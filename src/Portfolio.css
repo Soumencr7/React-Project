@@ -1,0 +1,374 @@
+/* ============================
+   TOP HEADER BANNER
+============================ */
+
+.services-banner {
+    width: 100%;
+    height: 350px;
+    background: linear-gradient(90deg, #0a0a0a, #004561, #0a0a0a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-radius: 0 0 35px 35px;
+  }
+  
+  .services-logo-left {
+    position: absolute;
+    left: 40px;
+    top: 35px;
+    width: 180px;
+  }
+  
+  .services-logo-right {
+    position: absolute;
+    right: 40px;
+    top: 35px;
+    width: 200px;
+  }
+  
+  .services-title {
+    font-size: 75px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 2px;
+  }
+  
+  /* ============================
+     PORTFOLIO TABS
+  ============================ */
+  
+  .portfolio-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 130px;
+    padding: 0 100px;
+  }
+  
+  .portfolio-item {
+    flex-grow: 1;
+    flex-basis: 0;
+    cursor: pointer;
+    padding: 30px 25px;
+    border-radius: 20px;
+    background-color: #2c2c2c;
+    color: #fff;
+    font-weight: 500;
+    font-size: 30px;
+    text-align: center;
+    white-space: nowrap;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .portfolio-item:hover {
+    background-color: #004561;
+    color: #fff;
+  }
+  
+  .portfolio-item.active {
+    background-color: #00bfff;
+    color: #0a0a0a;
+    box-shadow: 0 4px 15px rgba(0, 191, 255, 0.4);
+  }
+  
+  /* ============================
+     PORTFOLIO WEBSITES CARDS
+  ============================ */
+  
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 70px 100px;
+  }
+  
+  /* Card */
+  .portfolio-card {
+    background: #1b1b1b;
+    border-radius: 22px;
+    padding: 20px;
+    color: #fff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.75);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .portfolio-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.9);
+  }
+  
+  /* Image */
+  .portfolio-card img {
+    width: 100%;
+    height: auto;              /* FULL image height */
+    object-fit: contain;       /* NO CROP */
+    border-radius: 16px;
+    margin-bottom: 18px;
+    background: #000;          /* clean black background */
+  }
+  
+  /* Text */
+  .portfolio-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  
+  .portfolio-card p {
+    font-size: 15px;
+    color: #cfcfcf;
+    line-height: 1.6;
+  }
+  
+  /* Read more / less */
+  .read-toggle {
+    color: #00bfff;
+    cursor: pointer;
+    font-weight: 500;
+    margin-left: 5px;
+  }
+  
+  /* Visit Now */
+  .visit-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #00bfff;
+    text-decoration: none;
+  }
+  
+  .visit-link:hover {
+    text-decoration: underline;
+  }
+  
+  /* ============================
+     RESPONSIVE
+  ============================ */
+  
+  @media (max-width: 1200px) {
+    .portfolio-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .portfolio-container {
+      padding: 0 20px;
+    }
+  
+    .portfolio-grid {
+      grid-template-columns: 1fr;
+      padding: 40px 20px;
+    }
+  
+    .portfolio-item {
+      font-size: 20px;
+      padding: 20px;
+    }
+  }
+
+  /* ============================
+   VR PORTFOLIO STYLE (MATCHES WEBSITE CARDS)
+============================ */
+
+/* GRID */
+.vr-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 70px 100px;
+}
+
+/* CARD */
+.vr-card {
+  background: #1b1b1b;
+  border-radius: 22px;
+  padding: 20px;
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.75);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.vr-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.9);
+}
+
+/* IFRAME CONTAINER (BLACK BORDER LIKE IMAGE) */
+.vr-iframe-wrapper {
+  width: 100%;
+  height: 260px;
+  background: #000;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+/* IFRAME */
+.vr-iframe-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  pointer-events: none;
+}
+
+/* TEXT AREA */
+.vr-overlay {
+  position: static;
+  padding: 0;
+  background: none;
+}
+
+/* TITLE */
+.vr-overlay h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+/* BEST VIEW (REPLACES READ MORE) */
+.best-view-btn {
+  font-size: 14px;
+  color: #ffffff;   /* WHITE */
+  font-weight: 500;
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.best-view-btn:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+
+/* ============================
+   RESPONSIVE
+============================ */
+
+@media (max-width: 1200px) {
+  .vr-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .vr-grid {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+  }
+
+  .vr-iframe-wrapper {
+    height: 220px;
+  }
+}
+
+
+/* ============================
+   AUGMENTED REALITY CARDS
+============================ */
+
+/* GRID */
+.ar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding:100px 100px;
+}
+
+/* CARD */
+.ar-card {
+  background: #1b1b1b;
+  border-radius: 22px;
+  padding: 20px;
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.75);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ar-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.9);
+}
+
+/* IFRAME FRAME (BLACK BORDER LIKE IMAGE) */
+.ar-iframe-wrapper {
+  width: 100%;
+  height: 260px;
+  background: #000;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+.ar-iframe-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* TITLE */
+.ar-card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+/* VISIT NOW (WHITE, LIKE YOUR SITE) */
+.ar-visit-link {
+  font-size: 14px;
+  color: #ffffff;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.ar-visit-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+
+@media (max-width: 1200px) {
+  .ar-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .ar-grid {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+  }
+
+  .ar-iframe-wrapper {
+    height: 220px;
+  }
+}
+
+
+
+
+/* Large desktops */
+@media (min-width: 1440px) {}
+
+/* Laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets */
+@media (max-width: 992px) {}
+
+/* Large phones */
+@media (max-width: 768px) {}
+
+/* Small phones */
+@media (max-width: 480px) {}
+
+

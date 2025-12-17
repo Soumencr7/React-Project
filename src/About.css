@@ -1,0 +1,367 @@
+/* Full Page Background */
+.about-page {
+    width: 100%;
+    background: #000;
+    min-height: 100vh;
+    margin-top: 30px;
+  }
+  
+  /* ========== TOP BANNER ========== */
+  .about-banner {
+    width: 100%;
+    height: 350px;
+    background: linear-gradient(90deg, #0a0a0a, #004561, #0a0a0a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-radius: 0 0 35px 35px;
+  }
+  
+  /* Left Logo */
+  .about-logo-left {
+    position: absolute;
+    left: 40px;
+    top: 35px;
+    width: 180px;
+    height: auto;
+  }
+  
+  /* Right Logo */
+  .about-logo-right {
+    position: absolute;
+    right: 40px;
+    top: 35px;
+    width: 200px;
+    height: auto;
+    cursor: pointer;
+  }
+  
+  /* Title */
+  .about-title {
+    font-size: 75px;
+    color: #fff;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 2px;
+  }
+  
+  /* ========== OVERVIEW SECTION ========== */
+  .overview-section-about {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 70px;
+    box-sizing: border-box;
+  }
+  
+  /* Left Side Heading */
+  .overview-left {
+    width: 40%;
+    
+  }
+  
+  .overview-heading {
+    font-size: 75px;
+    font-weight: 800;
+    color: #888;
+    margin-bottom: 10px;
+    text-decoration: none;
+    font-style: normal;
+  }
+  
+  .overview-tagline {
+    font-size: 20px;
+    color: #ccc;
+  }
+  
+  /* Right Content */
+  .overview-right {
+    width: 55%;
+    font-size: 20px;
+    line-height: 1.9;
+    color: #ddd;
+    text-align: left;
+  }
+  
+  /* Responsive */
+  @media (max-width: 1000px) {
+    .overview-section-about {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .overview-left,
+    .overview-right {
+      width: 100%;
+    }
+  
+    .overview-right {
+      margin-top: 30px;
+      text-align: left;
+    }
+  
+    .about-title {
+      font-size: 45px;
+    }
+  }
+
+   /* Awards Section */
+   .awards-section {
+    width: 100%;
+    padding: 60px 40px 60px 40px;  
+    /*   top  right bottom left  */
+    color: #fff;
+    box-sizing: border-box;
+}
+
+
+/* Centered Title */
+.awards-title {
+    font-size: 70px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.awards-subtitle {
+    font-size: 22px;
+    color: #aaa;
+    margin-bottom: 80px;
+    text-align: left;
+}
+
+/* FULL-WIDTH GRID (EDGE-TO-EDGE) WITH GAPS */
+.awards-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;        /* ✔ gap between cards */
+    padding: 0 0px;  /* ✔ left/right edge space like reference */
+    box-sizing: border-box;
+}
+
+.award-card {
+    background: #0b0b0b;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0px 0px 25px rgba(255,255,255,0.12);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.award-card:hover {
+    transform: translateY(-5px);
+}
+
+.award-image {
+    width: 100%;
+    display: block;
+}
+
+/* Caption */
+.award-caption {
+    font-size: 18px;
+    color: #ccc;
+    margin: 15px 0 20px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .awards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .awards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+/* CAREER SECTION */
+.career-block {
+    width: 100%;
+    padding: 80px 60px;
+    background: linear-gradient(180deg, #00323f 0%, #000000 100%);
+    color: white;
+  }
+  
+  .career-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 50px;
+    gap: 40px;
+  }
+  
+  .career-left {
+    flex: 1;
+  }
+  
+  .career-title {
+    font-size: 64px;
+    font-weight: 800;
+    margin: 0;
+    color: #8e8e8e;
+    letter-spacing: 1px;
+    font-style: normal;
+    text-decoration: none;
+  }
+  
+  .career-sub {
+    margin-top: 5px;
+    font-size: 20px;
+    color: #bfbfbf;
+  }
+  
+  .career-right {
+    flex: 1.2;
+    font-size: 21px;
+    line-height: 1.6;
+    color: #dcdcdc;
+  }
+  
+  .career-right a {
+    color: #00b7ff;
+    font-weight: 600;
+  }
+  
+  /* IMAGE BOX */
+  .career-image-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+  }
+  
+  .career-image-box img {
+    width: 70%;
+    border-radius: 40px;
+    display: block;
+  }
+
+/* =============================
+   CAREER APPLY BUTTON
+============================= */
+.career-apply-btn {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center; /* center the button */
+}
+
+.career-apply-btn button {
+  width: 240px;             /* wider button */
+  height: 50px;             /* slightly shorter height */
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 35px;
+  border: 2px solid #009bdb;
+  background-color: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.career-apply-btn button:hover {
+  background-color: #009bdb;
+  color: #fff;
+  border-color: #009bdb;
+}
+
+/* =============================
+   JOB FORM BOX
+============================= */
+.job-form {
+  width: 600px;                  /* correct width for client design */
+  background-color: #ffffff;     /* white box */
+  padding: 40px 35px;            /* slightly smaller padding */
+  border-radius: 20px;           /* soft corners */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12); /* soft shadow */
+  display: flex;
+  flex-direction: column;
+  gap: 25px;                     /* spacing between fields */
+}
+
+/* FORM TITLE */
+.job-form-title {
+  font-size: 28px;               /* slightly smaller to match client */
+  font-weight: 700;
+  text-align: center;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+/* TWO COLUMN ROW */
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  gap: 20px;                           /* space between columns */
+}
+
+/* FULL WIDTH FIELD */
+.full {
+  grid-column: span 2;                 /* stretch across both columns */
+}
+
+/* INPUTS AND SELECTS */
+.job-form input,
+.job-form select,
+.job-form textarea {
+  padding: 14px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #fdfdfd;
+  outline: none;
+  transition: 0.3s;
+}
+
+.job-form input:focus,
+.job-form select:focus,
+.job-form textarea:focus {
+  border-color: #009bdb;
+  box-shadow: 0 0 5px rgba(0,155,219,0.3);
+}
+
+/* SUBMIT BUTTON */
+.apply-now-btn {
+  width: 200px;
+  height: 50px;
+  background: #ff7f00;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 20px auto 0 auto;  /* center button */
+  transition: 0.3s ease;
+}
+
+.apply-now-btn:hover {
+  background: #22c516; /* green on hover */
+}
+
+
+
+/* Large desktops */
+@media (min-width: 1440px) {}
+
+/* Laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets */
+@media (max-width: 992px) {}
+
+/* Large phones */
+@media (max-width: 768px) {}
+
+/* Small phones */
+@media (max-width: 480px) {}
+

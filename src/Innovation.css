@@ -1,0 +1,554 @@
+/* ========== IOT AUTOMATION SECTION ========== */
+
+.iotautomation-section-innovation {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 70px 40px;
+    box-sizing: border-box;
+    background: #000;
+    
+  }
+  
+  /* Left */
+  .iotautomation-left {
+    width: 40%;
+  }
+  
+  .iotautomation-heading {
+    font-size: 70px;
+    font-weight: 800;
+    color: #8a8a8a;
+    margin-bottom: 12px;
+    text-decoration: none;
+    font-style: normal;
+    
+  }
+  
+  .iotautomation-tagline {
+    font-size: 20px;
+    color: #8a8a8a;
+  }
+  
+  /* Right */
+  .iotautomation-right {
+    width: 55%;
+    font-size: 20px;
+    line-height: 1.9;
+    color: #8a8a8a;
+  }
+  
+  /* Button */
+  .right-outline-btn {
+    margin-top: 25px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .right-outline-btn .btn-text {
+    color: #ffffff;
+    font-size: 16px;
+  }
+  
+  .right-outline-btn .btn-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    color: #ffffff;
+    transition: all 0.3s ease;
+  }
+  
+  .right-outline-btn:hover .btn-arrow {
+    transform: translateX(5px);
+  }
+  
+  /* ========== IMAGE SECTION ========== */
+  
+  .iotautomation-image-wrap {
+    width: 100%;
+    padding: 0 70px 80px;
+    box-sizing: border-box;
+    margin-top: 55px;
+  }
+  
+  .iotautomation-image {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    display: block;
+  
+    /* NEW */
+    filter: grayscale(100%);
+    transition: filter 0.45s ease, transform 0.45s ease;
+  }
+  
+  .iotautomation-image:hover {
+    filter: grayscale(0%);
+    transform: scale(1.02); /* subtle premium zoom */
+  }
+  
+  
+  /* ========== RESPONSIVE ========== */
+  
+  @media (max-width: 1000px) {
+    .iotautomation-section-innovation {
+      flex-direction: column;
+      padding: 60px 30px 30px;
+    }
+  
+    .iotautomation-left,
+    .iotautomation-right {
+      width: 100%;
+    }
+  
+    .iotautomation-right {
+      margin-top: 25px;
+    }
+  
+    .iotautomation-heading {
+      font-size: 46px;
+    }
+  
+    .iotautomation-image-wrap {
+      padding: 0 30px 60px;
+    }
+  }
+
+
+  .right-outline-btn .btn-text {
+    color: #fff8f8;
+    transition: color 0.3s ease;
+  }
+  
+  .right-outline-btn .btn-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #00c3ff;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    line-height: 1;
+    padding-bottom: 2px;
+    color: #8a8a8a;
+    transition: border-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .right-outline-btn:hover .btn-text {
+    color: #00c3ff;
+  }
+  
+  .right-outline-btn:hover .btn-arrow {
+    border-color: #00c3ff;
+    color: #00c3ff;
+  }
+  
+
+  /* ================= SLICE VIEW SECTION ================= */
+
+.innovation-section {
+    width: 100%;
+    display: flex;
+    gap: 60px;
+    padding: 60px 70px;
+    background: #000;
+    box-sizing: border-box;
+  }
+  
+  /* LEFT IMAGE */
+  .innovation-image-wrap {
+    width: 55%;
+  }
+  
+  .innovation-image {
+    width: 100%;
+    border-radius: 22px;
+    display: block;
+  
+    /* black & white default */
+    filter: grayscale(100%);
+    transition: filter 0.5s ease, transform 0.5s ease;
+  }
+  
+  .innovation-image-wrap:hover .innovation-image {
+    filter: grayscale(0%);
+    transform: scale(1.02);
+  }
+  
+  /* RIGHT CONTENT */
+  .innovation-content {
+    width: 45%;
+    background: linear-gradient(
+      180deg,
+      rgba(25, 25, 25, 0.95),
+      rgba(15, 15, 15, 0.95)
+    );
+    padding: 50px;
+    border-radius: 22px;
+  }
+  
+  .innovation-title {
+    font-size: 70px;
+    font-weight: 800;
+    color: #8a8a8a;
+    margin-bottom: 10px;
+    text-decoration: none;
+    font-style: normal;
+  }
+  
+  .innovation-subtitle {
+    font-size: 18px;
+    color: #8a8a8a;
+    margin-bottom: 25px;
+  }
+  
+  .innovation-desc {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #8a8a8a;
+    padding-top: 30px;
+  }
+  
+  /* ================= RESPONSIVE ================= */
+  
+  @media (max-width: 1000px) {
+    .innovation-section {
+      flex-direction: column;
+      padding: 60px 30px;
+    }
+  
+    .innovation-image-wrap,
+    .innovation-content {
+      width: 100%;
+    }
+  
+    .innovation-title {
+      font-size: 42px;
+    }
+  }
+
+  /* ================= CESC TRANSMISSION SECTION ================= */
+.innovation-alt-section {
+    width: 100%;
+    display: flex;
+    gap: 60px;
+    padding: 60px 70px;
+    background: #000;
+    box-sizing: border-box;
+    align-items: stretch; /* ensures content and image have same height */
+}
+
+/* LEFT CONTENT */
+.innovation-alt-section .innovation-content {
+    flex: 1; /* takes up equal height as image */
+    background: linear-gradient(
+      180deg,
+      rgba(25, 25, 25, 0.95),
+      rgba(15, 15, 15, 0.95)
+    );
+    padding: 50px;
+    border-radius: 22px;
+    box-sizing: border-box;
+    color: #8a8a8a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centers content vertically if short */
+}
+
+/* RIGHT IMAGE */
+.innovation-alt-section .innovation-image-wrap {
+    flex: 1; /* same height as content */
+    text-align: right;
+}
+
+.innovation-alt-section .innovation-image {
+    width: 100%;
+    height: 100%; /* fills the wrap */
+    object-fit: cover; /* keeps image proportions */
+    border-radius: 22px;
+    display: block;
+    filter: grayscale(100%);
+    transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+.innovation-alt-section .innovation-image-wrap:hover .innovation-image {
+    filter: grayscale(0%);
+    transform: scale(1.02);
+}
+
+/* Titles and text */
+.innovation-alt-section .innovation-title {
+    font-size: 70px;
+    font-weight: 800;
+    color: #8a8a8a;
+    margin-bottom: 10px;
+    font-style: normal;
+}
+
+.innovation-alt-section .innovation-subtitle {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #8a8a8a;
+}
+
+.innovation-alt-section .innovation-desc {
+    font-size: 18px;
+    line-height: 1.9;
+    padding-top: 30px;
+    color: #8a8a8a;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .innovation-alt-section {
+        flex-direction: column;
+        padding: 60px 30px;
+        text-align: center;
+    }
+
+    .innovation-alt-section .innovation-content,
+    .innovation-alt-section .innovation-image-wrap {
+        width: 100%;
+        height: auto; /* content determines height on small screens */
+    }
+
+    .innovation-alt-section .innovation-title {
+        font-size: 42px;
+    }
+
+    .innovation-alt-section .innovation-image-wrap {
+        margin-top: 30px;
+        text-align: center;
+    }
+}
+
+
+
+/* ================= ELECTRICAL MACHINE SIMULATION ================= */
+.electrical-machine-section {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 70px 40px;
+    box-sizing: border-box;
+    background: #000;
+}
+
+/* LEFT */
+.electrical-machine-left {
+    width: 40%;
+}
+
+.electrical-machine-heading {
+    font-size: 70px;
+    font-weight: 800;
+    color: #8a8a8a;
+    margin-bottom: 12px;
+    text-decoration: none;
+    font-style: normal;
+}
+
+.electrical-machine-tagline {
+    font-size: 20px;
+    color: #8a8a8a;
+}
+
+/* RIGHT */
+.electrical-machine-right {
+    width: 55%;
+    font-size: 20px;
+    line-height: 1.9;
+    color: #8a8a8a;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .electrical-machine-section {
+        flex-direction: column;
+        padding: 60px 30px;
+    }
+
+    .electrical-machine-left,
+    .electrical-machine-right {
+        width: 100%;
+    }
+
+    .electrical-machine-heading {
+        font-size: 42px;
+    }
+
+    .electrical-machine-right {
+        margin-top: 30px;
+        text-align: left;
+    }
+}
+
+/* ================= ELECTRICAL MACHINE SIMULATION IMAGES ================= */
+.electrical-simulation-images {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 40px 70px 80px;
+    background: #000;
+    box-sizing: border-box;
+  }
+  
+  .electrical-simulation-images img {
+    width: 100%;
+    border-radius: 22px;
+    display: block;
+    
+  /* THIN WHITE BORDER */
+  border: 1px solid rgba(255, 255, 255, 0.6);
+    /* BLACK & WHITE DEFAULT */
+    filter: grayscale(100%);
+    transition: filter 0.5s ease, transform 0.5s ease;
+  }
+  
+  /* SHOW ORIGINAL COLOR ON HOVER */
+  .electrical-simulation-images img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.02);
+  }
+  
+  /* Responsive */
+  @media (max-width: 1000px) {
+    .electrical-simulation-images {
+      grid-template-columns: 1fr;
+      padding: 30px;
+    }
+  }
+
+
+
+  /* ================= CESC STYLE INNOVATION ================= */
+.innovation-alt-section {
+    width: 100%;
+    display: flex;
+    gap: 60px;
+    padding: 60px 70px;
+    background: #000;
+    box-sizing: border-box;
+    align-items: stretch;
+  }
+  
+  /* IMAGE */
+  .innovation-image-wrap {
+    flex: 1;
+    border-radius: 22px;
+    overflow: hidden;
+  }
+  
+  .innovation-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  
+    /* B&W default */
+    filter: grayscale(100%);
+    transition: filter 0.5s ease, transform 0.5s ease;
+  }
+  
+  .innovation-image-wrap:hover .innovation-image {
+    filter: grayscale(0%);
+    transform: scale(1.03);
+  }
+  
+  /* CONTENT */
+  .innovation-content {
+    flex: 1;
+    padding: 50px;
+    border-radius: 22px;
+    background: linear-gradient(
+      180deg,
+      rgba(20, 20, 20, 0.95),
+      rgba(10, 10, 10, 0.95)
+    );
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  /* TEXT */
+  .innovation-title {
+    font-size: 70px;
+    font-weight: 800;
+    color: #8a8a8a;
+    margin-bottom: 12px;
+  }
+  
+  .innovation-subtitle {
+    font-size: 18px;
+    color: #8a8a8a;
+    margin-bottom: 25px;
+  }
+  
+  .innovation-desc {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #8a8a8a;
+  }
+  
+  /* BUTTON */
+  .right-outline-btn {
+    margin-top: 35px;
+    padding: 14px 36px;
+    border-radius: 50px;
+    border: 2px solid #8a8a8a;
+    background: transparent;
+    color: #8a8a8a;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: fit-content;
+  }
+  
+  .right-outline-btn:hover {
+    background: #8a8a8a;
+    color: #000;
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 1000px) {
+    .innovation-alt-section {
+      flex-direction: column;
+      padding: 60px 30px;
+    }
+  
+    .innovation-title {
+      font-size: 42px;
+    }
+  }
+
+
+
+
+  /* Large desktops */
+@media (min-width: 1440px) {}
+
+/* Laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets */
+@media (max-width: 992px) {}
+
+/* Large phones */
+@media (max-width: 768px) {}
+
+/* Small phones */
+@media (max-width: 480px) {}
+
+  
+  
+
+  

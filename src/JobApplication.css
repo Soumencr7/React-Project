@@ -1,0 +1,122 @@
+/* ============================
+   FORM WRAPPER
+============================ */
+.job-form {
+    width: 80%;
+    max-width: 900px;          /* BIG clean rectangle */
+    margin: 40px auto 0;       /* gap from career image */
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 14px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  /* ============================
+     TITLE
+  ============================ */
+  .job-form-title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    text-decoration: none;
+    font-style: normal;
+  }
+  
+  /* ============================
+     ROW LAYOUT (2 ROWS)
+  ============================ */
+  .row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  /* 2 big boxes per row */
+    gap: 18px 25px;
+  }
+  
+  .row .full {
+    grid-column: span 2;      /* FULL-width Address */
+  }
+  
+  /* ============================
+     INPUT + SELECT STYLE
+  ============================ */
+  .job-form input,
+  .job-form select {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    border: 1px solid #d3d3d3;
+    border-radius: 8px;
+    background: #fafafa;
+    outline: none;
+    transition: 0.2s;
+  }
+  
+  .job-form input:focus,
+  .job-form select:focus {
+    border-color: #009bdb;
+  }
+  
+  /* File input smaller height */
+  .job-form input[type="file"] {
+    padding: 8px;
+    background: #fff;
+  }
+  
+  /* ============================
+     APPLY BUTTON
+  ============================ */
+  .apply-now-btn {
+    width: fit-content;
+    align-self: center;
+    padding: 12px 32px;
+    background: #009bdb;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: 0.2s;
+  }
+  
+  .apply-now-btn:hover {
+    background: #007fb4;
+    transform: translateY(-1px);
+  }
+  
+  /* ============================
+     RESPONSIVE
+  ============================ */
+  @media (max-width: 600px) {
+    .row {
+      grid-template-columns: 1fr;
+    }
+  
+    .row .full {
+      grid-column: span 1;
+    }
+  
+    .apply-now-btn {
+      width: 100%;
+      text-align: center;
+    }
+  }
+  
+
+  /* Large desktops */
+@media (min-width: 1440px) {}
+
+/* Laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets */
+@media (max-width: 992px) {}
+
+/* Large phones */
+@media (max-width: 768px) {}
+
+/* Small phones */
+@media (max-width: 480px) {}

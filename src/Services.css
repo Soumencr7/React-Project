@@ -1,0 +1,412 @@
+/* PAGE BACKGROUND */
+.services-page {
+  width: 100%;
+  background: #000;
+  min-height: 100vh;
+  padding-bottom: 100px;
+  font-family: "Poppins", sans-serif;
+  margin-top: 30px;
+}
+
+/* ============================
+   TOP HEADER BANNER (No changes needed here)
+============================ */
+.services-banner {
+  width: 100%;
+  height: 350px;
+  background: linear-gradient(90deg, #0a0a0a, #004561, #0a0a0a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border-radius: 0 0 35px 35px;
+}
+
+.services-logo-left {
+  position: absolute;
+  left: 40px;
+  top: 35px;
+  width: 180px;
+}
+
+.services-logo-right {
+  position: absolute;
+  right: 40px;
+  top: 35px;
+  width: 200px;
+}
+
+.services-title {
+  font-size: 75px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+/* ============================
+   SERVICES GRID LAYOUT (APPLYING SMALL GAPS)
+============================ */
+.services-grid-container {
+  padding: 80px 20px 0; 
+  display: flex;
+  justify-content: center;
+  max-width: 100%; 
+  margin: 0 auto; 
+}
+
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;   /* ⭐ ADD THIS LINE ⭐ */
+  justify-content: flex-start;
+  gap: 15px;
+  width: 100%;
+}
+
+
+/* ============================
+   SERVICE CARD CORE STYLES (ADJUSTED WIDTH FOR GAPS)
+============================ */
+.service-card {
+  width: calc(33.33% - 10px);
+  height: 700px; 
+  perspective: 1000px; 
+  box-sizing: border-box; 
+  border-radius: 10px;
+  overflow: hidden; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
+  margin-bottom: 10px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  border-radius: 15px;
+}
+
+/* Apply the flip transformation */
+.service-card.is-flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 15px;
+  background-size: cover; 
+  background-position: center;
+  color: white; 
+}
+
+/* === CARD FRONT STYLES (LAYOUT MODIFIED) === */
+.card-front {
+  display: flex;
+  flex-direction: column;
+  /* Removed justify-content: flex-end; as it's handled by the overlay now */
+}
+
+.content-overlay {
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.7); 
+    height: 100%; 
+    display: flex;
+    flex-direction: column;
+    /* CHANGE 1: Use space-between to push title to top, footer to bottom, and paragraph to middle */
+    justify-content: space-between; 
+}
+
+/* CHANGE 2: Ensure titles align properly at the top */
+.card-title {
+  font-size: 3.5em; 
+  font-weight: 400;
+  margin-bottom: 0; /* Remove margin bottom for cleaner top alignment */
+  color: #fff; 
+  text-decoration: none; 
+  font-style: normal;
+
+}
+
+/* CHANGE 3: Center the paragraph text within its container */
+.card-paragraph {
+  font-size: 1.1em; 
+  line-height: 1.5;
+  margin-bottom: 0; /* Remove bottom margin for cleaner alignment with space-between */
+  text-align: center; /* Center the text horizontally */
+  /* This item is automatically positioned in the middle vertically by justify-content: space-between */
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.info-section {
+  display: flex;
+  align-items: center;
+  font-size: 1em;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+.plus-icon {
+  font-size: 1.8em; 
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.view-more-placeholder {
+    color: white;
+    font-size: 1em;
+    padding: 10px 18px;
+    border: 1px solid transparent; 
+}
+
+/* === CARD BACK STYLES === */
+.card-back {
+  transform: rotateY(180deg); 
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: flex-start; 
+  padding: 30px;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.6);
+  background-blend-mode: multiply;
+}
+
+.tech-buttons-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%; 
+    align-items: center;
+    margin-top: 150px; 
+}
+
+.tech-button {
+  width: 100%;
+  background-color: white;
+  color: #1a1a1a;
+  padding: 18px 20px; 
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2em;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s;
+}
+
+.tech-button:hover {
+  background-color: #f0f0f0;
+}
+
+/* --- Description Box Styling --- */
+.description-box {
+  position: absolute; 
+  top: 30px; 
+  left: 50%;
+  transform: translateX(-50%); 
+  
+  width: 90%; 
+  
+  background-color: white;
+  color: #1a1a1a;
+  padding: 30px 25px; 
+  border-radius: 20px; 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  text-align: left;
+  line-height: 1.5;
+  font-size: 1em; 
+  animation: fadeIn 0.4s ease-out; 
+}
+
+.description-box .tech-title {
+    font-size: 1.4em; 
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.description-box p {
+    margin: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(-10px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+
+  /*Why Us Section*/ 
+
+  .why-us-container {
+    width: 100%;               /* Full width */
+    color: #fff;
+    padding-left: 20px;        /* Horizontal padding */
+    padding-right: 20px;
+    
+    margin-top: 60px;          /* Gap from previous section */
+    margin-bottom: 40px;       /* Gap below */
+    
+    display: block;            /* Ensure normal flow */
+    text-align: left;          /* Left aligned */
+  }
+  
+  .why-title {
+    font-size: 75px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 20px 0;        /* Gap below title for subtitle */
+    color: #d3d3d3;
+    text-decoration: none;
+    font-style: normal;
+    margin-left: 4%;
+  }
+  
+  .why-desc {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #b3b3b3;
+    max-width: 2100px;         /* Optional: readable width */
+    margin: 0;
+    margin-left: 4%;
+  }
+
+
+
+
+  /*Cutting Edge*/ 
+  
+ /* Cutting Edge */ 
+  
+ 
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: white;
+}
+
+.cutting-edge-technology {
+  padding: 40px 5%; 
+  display: block; 
+  margin: 0 auto;
+  /* Add this to override any parent flex centering */
+  justify-content: flex-start !important; 
+  align-items: flex-start !important;
+}
+
+.cutting-edge-technology h2 {
+  font-size: 40px; 
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  color: #eee;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: left;
+  width: 100%;
+  /* >>> Add this line <<< */
+  margin-left: -0.5%; 
+}
+
+
+.items-container {
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 15px; 
+}
+
+.item-box {
+  background-color: #1a1a1a; 
+  padding: 25px; 
+  border-radius: 8px; 
+  position: relative;
+  cursor: pointer;
+  border: 1px solid #333; 
+  height: 180px; 
+  transition: all 0.4s ease-in-out; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Hover/Active State Styling: The box expands vertically */
+.item-box.hovered {
+  height: 300px; 
+  background: linear-gradient(135deg, #1c1c1c, #3a3a3a); 
+  border-color: #555; 
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); 
+}
+
+.item-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.item-icon {
+  width: 80px; 
+  height: auto;
+  filter: brightness(0) invert(1); 
+  margin-bottom: 15px; 
+}
+
+.item-title {
+  font-size: 30px;
+  margin: 0;
+  color: #fff;
+  text-align: left;
+  font-weight: bold;
+}
+
+/* The description container */
+.item-description {
+  margin-top: 20px; 
+  background-color: #242424; 
+  color: #ccc; 
+  padding: 12px; 
+  font-size: 20px; 
+  font-weight: normal;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out 0.1s; 
+}
+
+.item-box.hovered .item-description {
+  opacity: 1;
+}
+
+.item-description p {
+  margin: 0;
+}
+
+
+
+
+/* Large desktops */
+@media (min-width: 1440px) {}
+
+/* Laptops */
+@media (max-width: 1200px) {}
+
+/* Tablets */
+@media (max-width: 992px) {}
+
+/* Large phones */
+@media (max-width: 768px) {}
+
+/* Small phones */
+@media (max-width: 480px) {}
+
+
+  
+  
